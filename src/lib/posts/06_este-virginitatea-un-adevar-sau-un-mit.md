@@ -54,7 +54,7 @@ Dacă din punct de vedere medical nu pierzi și nu schimbi nimic fizic, de ce es
 
 ### În concluzie...
 
-<p class="fara-alineat">Virginitatea este o idee inventată de minți rigide, care au vrut să măsoare demnitatea umană printr-un filtru moralist.</p>
+<p class="fara-alineat">Virginitatea este un concept social și personal căruia unele comunități îi dau o mare încărcătură morală. Problema apare atunci când este folosit pentru a măsura demnitatea, maturitatea sau valoarea unei persoane.</p>
 
 <p class="fara-alineat">În clipa în care scapi de acest complex din minte și realizezi că valoarea ta ca om nu stă în numărul de experiențe pe care le-ai avut (fie zero, fie o sută), capeți o libertate interioară imensă. Nu lăsa stereotipurile să-ți dicteze stima de sine. Ești un om complet indiferent de trecutul tău intim.</p>
 
