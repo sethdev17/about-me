@@ -3,7 +3,6 @@
     import { page } from '$app/stores';
     import { slide } from 'svelte/transition';
     import { language } from '$lib/stores.js';
-    import { goto } from '$app/navigation';
 
     export let t = {};
     export let scrollToSection = (id) => { window.location.href = `/#${id}` };
@@ -38,11 +37,6 @@
         isMenuOpen = false;
     };
 
-    function goToThoughts() {
-      isMenuOpen = false;
-      goto('/gânduri');
-    }
-    
     function handleGlobalScroll() {
         isScrolled = window.scrollY > 50;
     }
@@ -71,9 +65,6 @@
                 <button class="nav-link" class:active={currentSection === 'about'} on:click={() => scrollToSection('about')}>{t.navAbout || 'Despre'}</button>
                 <button class="nav-link" class:active={currentSection === 'projects'} on:click={() => scrollToSection('projects')}>{t.navProjects || 'Proiecte'}</button>
                 <button class="nav-link" class:active={currentSection === 'anime'} on:click={() => scrollToSection('anime')}>{t.navAnime || 'Anime'}</button>
-                <button class="nav-link thoughts-link" on:click={goToThoughts}>
-                    {t.navThoughts || 'Gândurile mele'} <span class="external-arrow">↗</span>
-                </button>
                 <button class="nav-link" class:active={currentSection === 'contact'} on:click={() => scrollToSection('contact')}>{t.navContact || 'Contact'}</button>
             </nav>
         {:else if onThoughtsPage}
@@ -113,9 +104,6 @@
             <button class="mobile-nav-link" on:click={() => scrollToSection('about')}>{t.navAbout || 'Despre'}</button>
             <button class="mobile-nav-link" on:click={() => scrollToSection('projects')}>{t.navProjects || 'Proiecte'}</button>
             <button class="mobile-nav-link" on:click={() => scrollToSection('anime')}>{t.navAnime || 'Anime'}</button>
-            <button class="mobile-nav-link thoughts-link-mobile" on:click={goToThoughts}>
-                {t.navThoughts || 'Gândurile mele'} <span class="external-arrow">↗</span>
-            </button>
             <button class="mobile-nav-link" on:click={() => scrollToSection('contact')}>{t.navContact || 'Contact'}</button>
         </nav>
     {/if}
@@ -329,14 +317,6 @@
     margin-left: auto;
   }
 
-  .thoughts-link-mobile {
-    color: #c4b5fd !important;
-    font-style: italic;
-  }
-  .thoughts-link-mobile:hover {
-    color: #ddd6fe !important;
-  }
-  
   @media (max-width: 767px) { 
     .header-content {
       padding-left: 1.5rem; 

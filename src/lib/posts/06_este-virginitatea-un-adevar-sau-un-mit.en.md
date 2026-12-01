@@ -54,7 +54,7 @@ If, from a medical point of view, you lose nothing and change nothing physically
 
 ### In conclusion...
 
-<p class="fara-alineat">Virginity is an idea invented by rigid minds that wanted to measure human dignity through a moralistic filter.</p>
+<p class="fara-alineat">Virginity is a social and personal concept to which some communities attach significant moral weight. The problem begins when it is used to measure a person's dignity, maturity or worth.</p>
 
 <p class="fara-alineat">The moment you get rid of this complex in your mind and realise that your worth as a person does not lie in the number of experiences you have had (be it zero or a hundred), you gain an immense inner freedom. Don't let stereotypes dictate your self-esteem. You are a complete person regardless of your intimate past.</p>
 
